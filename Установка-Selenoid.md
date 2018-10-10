@@ -7,4 +7,4 @@
 3. Перейти в папку C:\Users\%UserName%\.aerokube\selenoid (способом, описанным в пункте 2.1) и запустить selenoid командой.
 > Команда: selenoid_windows_amd64.exe -conf browsers.json -disable-docker -limit 30 -session-delete-timeout 300s
 
-Selenoid установлен и настроен! :>
+Selenoid готов к работе! :>
